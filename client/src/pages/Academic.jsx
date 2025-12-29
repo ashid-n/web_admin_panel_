@@ -9,6 +9,7 @@ const AcademicManagement = () => {
     const [subjects, setSubjects] = useState([]);
     const [exams, setExams] = useState([]);
     const [calendar, setCalendar] = useState([]);
+    
 
     const tabs = [
         { id: 'timetable', label: 'Timetable Approvals', icon: Clock },
